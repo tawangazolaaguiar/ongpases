@@ -29,6 +29,7 @@ jobs:
         with:
           enablement: true
 
+      # Keep one Pages artifact per workflow run; use a fresh push for a new deployment attempt.
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:
