@@ -103,3 +103,13 @@ h3 { color: var(--navy); font-size: 22px; margin: 12px 0; }
 }
 .logo img { display: block; width: 190px; height: 66px; object-fit: contain; object-position: left center; }
 @media (max-width: 600px) { .logo img { width: 158px; height: 58px; } }
+
+/* Páginas internas */
+.page-section { min-height: 58vh; }
+.page-lead { max-width: 850px; margin: 22px 0 0; color: var(--muted); font-size: 18px; }
+.page-copy { max-width: 900px; margin-top: 28px; color: var(--muted); font-size: 17px; }
+.notice-panel { max-width: 900px; margin-top: 36px; padding: 28px 32px; border-left: 4px solid var(--green); background: #f7f7f6; }
+.notice-panel h3 { margin-top: 0; }
+.notice-panel p { margin-bottom: 0; color: var(--muted); }
+.menu a.active { color: var(--navy); font-weight: 800; }
+@media (max-width: 850px) { .menu a.active { color: var(--navy); } }
