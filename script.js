@@ -20,3 +20,12 @@ if (contactForm) contactForm.addEventListener("submit", (event) => {
   if (status) status.textContent = "Mensagem pronta! Conecte este formulário a um serviço de envio.";
   contactForm.reset();
 });
+// Formulários demonstrativos: não enviam, não armazenam e não transmitem dados.
+document.querySelectorAll(".demo-submit-form").forEach((form) => {
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const status = form.querySelector(".form-status");
+    if (status) status.textContent = "Demonstração concluída. Nenhum dado foi enviado ou salvo.";
+    form.reset();
+  });
+});
