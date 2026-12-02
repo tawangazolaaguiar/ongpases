@@ -29,3 +29,18 @@ document.querySelectorAll(".demo-submit-form").forEach((form) => {
     form.reset();
   });
 });
+
+const pasesPaymentOptions = document.querySelectorAll('input[name="pases-payment"]');
+const pasesPaymentPanels = {
+  pix: document.querySelector("#pases-pix-panel"),
+  credit: document.querySelector("#pases-credit-panel"),
+  debit: document.querySelector("#pases-debit-panel"),
+  boleto: document.querySelector("#pases-boleto-panel")
+};
+pasesPaymentOptions.forEach((option) => {
+  option.addEventListener("change", () => {
+    Object.entries(pasesPaymentPanels).forEach(([key, panel]) => {
+      if (panel) panel.hidden = key !== option.value;
+    });
+  });
+});
