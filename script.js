@@ -44,3 +44,20 @@ pasesPaymentOptions.forEach((option) => {
     });
   });
 });
+
+/* Alternância entre login e cadastro da área do doador. */
+const accountTabs = document.querySelectorAll("[data-account-tab]");
+const accountPanels = document.querySelectorAll("[data-account-panel]");
+accountTabs.forEach((tab) => {
+  tab.addEventListener("click", () => {
+    const selected = tab.dataset.accountTab;
+    accountTabs.forEach((item) => {
+      const active = item === tab;
+      item.classList.toggle("is-active", active);
+      item.setAttribute("aria-selected", String(active));
+    });
+    accountPanels.forEach((panel) => {
+      panel.hidden = panel.dataset.accountPanel !== selected;
+    });
+  });
+});
