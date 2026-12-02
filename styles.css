@@ -101,3 +101,5 @@ h3 { color: var(--navy); font-size: 22px; margin: 12px 0; }
   .help-card { padding: 34px 24px; }
   .button-light { width: 100%; }
 }
+.logo img { display: block; width: 190px; height: 66px; object-fit: contain; object-position: left center; }
+@media (max-width: 600px) { .logo img { width: 158px; height: 58px; } }
