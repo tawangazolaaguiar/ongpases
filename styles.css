@@ -181,3 +181,52 @@ h3 { color: var(--navy); font-size: 22px; margin: 12px 0; }
 .donor-registration .consent-line input { width: 18px; min-height: 18px; margin-top: 3px; }
 .form-status { min-height: 1.5em; margin: 0; color: var(--green); font-size: 14px; font-weight: 700; }
 @media (max-width: 600px) { .form-two { grid-template-columns: 1fr; } .donor-registration { padding: 20px; } }
+
+
+/* Pagamentos PASES — layout compacto inspirado na organização do checkout L&A */
+.payment-container { max-width: 980px; }
+.pases-payment-section { max-width: 760px; padding: 0; border: 0; }
+.pases-payment-section .checkout-section-heading h3 { margin: 0 0 5px; color: var(--purple); font-family: Georgia,serif; font-size: 25px; font-weight: 500; }
+.pases-payment-section .checkout-section-heading p { margin: 0; color: var(--muted); font-size: 12px; }
+.pases-payment-section .payment-options { display: flex; flex-direction: column; gap: 9px; }
+.pases-payment-section .payment-option { min-height: 62px; display: flex; align-items: center; gap: 12px; padding: 10px 14px; border: 1px solid #dfe5e9; background: #fff; cursor: pointer; transition: border-color .18s, background .18s; }
+.pases-payment-section .payment-option:has(input:checked) { border-color: var(--green); background: #fbfefc; }
+.pases-payment-section .payment-option input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.pases-payment-section .payment-radio { display: grid; flex: 0 0 16px; width: 16px; height: 16px; place-items: center; border: 1px solid #aebbc4; border-radius: 50%; }
+.pases-payment-section .payment-option input:checked + .payment-radio { border-color: var(--green); }
+.pases-payment-section .payment-option input:checked + .payment-radio::after { width: 8px; height: 8px; border-radius: 50%; background: var(--green); content: ""; }
+.pases-payment-section .payment-option input:focus-visible + .payment-radio { outline: 2px solid var(--green); outline-offset: 3px; }
+.pases-payment-section .payment-option-copy { display: flex; flex: 1; flex-direction: column; gap: 3px; }
+.pases-payment-section .payment-option-copy strong { color: #344b5b; font-size: 13px; font-weight: 700; }
+.pases-payment-section .payment-option-copy small { color: var(--muted); font-size: 11px; }
+.pases-payment-section .payment-symbol { color: var(--green); font-size: 20px; }
+.payment-detail-panel { margin-top: 16px; padding: 20px; border: 1px solid #e1e7eb; background: #fff; }
+.payment-detail-panel[hidden] { display: none !important; }
+.payment-detail-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
+.payment-detail-heading h3 { margin: 0; color: var(--purple); font-family: Georgia,serif; font-size: 20px; font-weight: 500; }
+.payment-detail-panel > p { color: var(--muted); font-size: 12px; line-height: 1.6; }
+.pix-demo-inline { display: flex; align-items: center; gap: 18px; margin-top: 14px; padding: 12px; background: #f8fafb; border: 1px solid #edf0f2; }
+.pix-qr-small { flex: 0 0 112px; width: 112px; padding: 5px; background: #fff; border: 1px solid #e0e6e9; }
+.pix-qr-small svg { display: block; width: 100%; height: auto; shape-rendering: crispEdges; }
+.pix-demo-copy { display: flex; flex-direction: column; gap: 5px; }
+.pix-demo-copy strong { color: #344b5b; font-size: 13px; }
+.pix-demo-copy span, .pix-demo-copy small { color: var(--muted); font-size: 11px; line-height: 1.5; }
+.pix-demo-copy small b { color: var(--purple); }
+.pases-field-grid { margin-top: 16px; gap: 15px 13px; }
+.pases-field-grid .form-field { min-width: 0; display: flex; flex-direction: column; gap: 7px; }
+.pases-field-grid .form-field label { color: #425466; font-size: 12px; font-weight: 700; }
+.pases-field-grid .form-field input, .pases-field-grid .form-field select { width: 100%; min-height: 43px; padding: 0 12px; border: 1px solid #d6dfe5; border-radius: 2px; outline: none; background: #fff; color: #566673; font: inherit; font-size: 12px; }
+.pases-field-grid .form-field input:disabled, .pases-field-grid .form-field select:disabled { color: #63727d; background: #f7f9fa; opacity: 1; }
+.pases-field-grid .form-field input:focus, .pases-field-grid .form-field select:focus { border-color: var(--green); box-shadow: 0 0 0 2px #26965b18; }
+.pases-field-grid .form-field input::placeholder { color: #a0aab1; }
+.payment-inline-note { margin: 15px 0 0; padding: 11px 13px; border-left: 3px solid var(--green); background: #f4f8f5; color: #5f7067 !important; font-size: 11px !important; }
+.pases-payment-section .demo-tag { padding: 4px 8px; color: #536b5b; background: #edf5ef; font-size: 10px; letter-spacing: .04em; }
+.pases-payment-section .payment-footnote { margin: 22px 0; font-size: 12px; }
+@media (max-width: 600px) {
+ .payment-container { width: min(100% - 28px, 980px); }
+ .payment-detail-panel { padding: 15px; }
+ .pix-demo-inline { align-items: flex-start; gap: 12px; }
+ .pix-qr-small { flex-basis: 94px; width: 94px; }
+ .pases-field-grid { grid-template-columns: 1fr; }
+ .pases-field-grid .field-full { grid-column: auto; }
+}
