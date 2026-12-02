@@ -124,3 +124,19 @@ h3 { color: var(--navy); font-size: 22px; margin: 12px 0; }
 .nucleus-back { display: inline-block; margin-top: 34px; color: var(--navy); font-weight: 800; }
 @media (max-width: 850px) { .nucleus-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 520px) { .nucleus-gallery { grid-template-columns: 1fr; } }
+
+
+/* Conteúdo institucional da página Sobre */
+.about-institution { max-width: 980px; margin-top: 54px; }
+.about-institution h3, .about-pillar h3 { margin-bottom: 14px; font-size: 27px; }
+.about-section-lead { max-width: 920px; color: var(--muted); font-size: 17px; line-height: 1.75; }
+.objectives-list { display: grid; gap: 12px; margin: 22px 0 0; padding: 0; list-style: none; }
+.objectives-list li { position: relative; padding: 16px 18px 16px 48px; color: var(--muted); background: #fff; border: 1px solid var(--line); border-left: 3px solid var(--green); line-height: 1.65; }
+.objectives-list li::before { content: "+"; position: absolute; left: 18px; top: 13px; color: var(--green); font-size: 22px; font-weight: 900; }
+.about-pillars { display: grid; grid-template-columns: 1.4fr .8fr; gap: 22px; margin-top: 58px; }
+.about-pillar { padding: 30px; background: #f7f7f6; border-top: 4px solid var(--green); }
+.about-pillar p:not(.eyebrow) { color: var(--muted); line-height: 1.75; }
+.values-pillar { background: #f1f6fa; border-top-color: var(--navy); }
+.values-list { display: grid; gap: 12px; margin: 20px 0 0; padding: 0; list-style: none; }
+.values-list li { padding: 11px 14px; color: var(--navy); background: #fff; font-weight: 800; border-radius: 3px; }
+@media (max-width: 850px) { .about-pillars { grid-template-columns: 1fr; } }
