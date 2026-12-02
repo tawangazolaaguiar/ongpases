@@ -3,169 +3,119 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="PASES - Projeto Assistencial Sementes de Esperança"
-    />
+    <meta name="description" content="PASES - Projeto Assistencial Sementes de Esperança" />
+    <meta name="theme-color" content="#30247f" />
     <title>PASES | Projeto Assistencial Sementes de Esperança</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <header class="header">
       <nav class="nav container" aria-label="Navegação principal">
-        <a class="logo" href="#inicio" aria-label="ONG Pases - início">
-          <span class="logo-mark">P</span>
-          <span>PASES</span>
+        <a class="logo" href="#inicio" aria-label="PASES - início">
+          <span class="logo-word">PASES</span>
+          <span class="logo-caption">Projeto Assistencial<br />Sementes de Esperança</span>
         </a>
-
-        <button
-          class="menu-button"
-          type="button"
-          aria-expanded="false"
-          aria-controls="menu"
-          aria-label="Abrir menu"
-        >
-          <span></span>
-          <span></span>
-          <span></span>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+          <span></span><span></span><span></span>
         </button>
-
         <div class="menu" id="menu">
-          <a href="#sobre">Quem somos</a>
-          <a href="#projetos">Nossos núcleos</a>
-          <a href="#contato">Contato</a>
-          <a class="button button-small" href="#ajudar">Quero ajudar</a>
+          <a class="active" href="#inicio">Home</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#nucleos">Núcleos</a>
+          <a href="#projetos">Projetos</a>
+          <a href="#parcerias">Parcerias</a>
+          <a href="#contribua">Contribua</a>
+          <a href="#voluntario">Voluntário</a>
+          <a href="#contatos">Contatos</a>
         </div>
       </nav>
     </header>
 
     <main>
       <section class="hero" id="inicio">
-        <div class="container hero-grid">
-          <div class="hero-content">
-            <p class="eyebrow">Projeto Assistencial Sementes de Esperança</p>
-            <h1>Plantando esperança, formando cidadãos.</h1>
-            <p class="hero-text">
-              Educação, convivência, cultura, esporte e acolhimento para
-              crianças, adolescentes, jovens, adultos e idosos em situação de
-              vulnerabilidade.
-            </p>
-            <div class="hero-actions">
-              <a class="button" href="#ajudar">Doe agora</a>
-              <a class="text-link" href="#sobre">Conheça nosso trabalho</a>
-            </div>
-          </div>
-
-          <div class="hero-image" role="img" aria-label="Atividades realizadas pelo PASES">
-            <div class="hero-card">
-              <strong>Sementes de Esperança</strong>
-              <span>Uma comunidade mais forte</span>
-            </div>
-          </div>
+        <div class="hero-photo" role="img" aria-label="Imagem institucional do PASES"></div>
+        <div class="hero-shade"></div>
+        <div class="hero-content container">
+          <p class="hero-script">Seja muito bem-vindo!</p>
+          <h1>ao PASES - Projeto Assistencial Sementes de Esperança</h1>
+          <a class="hero-link" href="#sobre">Conheça nosso trabalho</a>
         </div>
       </section>
 
-      <section class="stats" aria-label="Áreas de atendimento">
-        <div class="container stats-grid">
-          <div>
-            <strong>Educação</strong>
-            <span>criação e convivência</span>
-          </div>
-          <div>
-            <strong>Cidadania</strong>
-            <span>direitos e oportunidades</span>
-          </div>
-          <div>
-            <strong>Cuidado</strong>
-            <span>todas as gerações</span>
-          </div>
+      <div class="blue-ribbon" aria-hidden="true"></div>
+
+      <section class="welcome-strip">
+        <div class="container welcome-inner">
+          <p>Uma Empresa com Responsabilidade Social</p>
+          <span>Plantando esperança, formando cidadãos.</span>
         </div>
       </section>
 
       <section class="section" id="sobre">
         <div class="container about-grid">
           <div>
-            <p class="eyebrow">Quem somos</p>
-            <h2>Uma OSC comprometida com o desenvolvimento humano.</h2>
+            <p class="eyebrow">Sobre o PASES</p>
+            <h2>Projeto Assistencial Sementes de Esperança</h2>
           </div>
           <div class="about-copy">
-            <p>
-              O PASES atua em Ceilândia/DF e em outras regiões por meio da
-              educação integral e de núcleos socioeducativos para crianças,
-              adolescentes, jovens, adultos e idosos.
-            </p>
-            <p>
-              Acreditamos que educação, convivência segura e acesso à cultura
-              são caminhos para formar caráter, fortalecer vínculos e integrar
-              as pessoas à sociedade de forma plena.
-            </p>
+            <p>O PASES atua em Ceilândia/DF e em outras regiões por meio da educação integral e de núcleos socioeducativos para crianças, adolescentes, jovens, adultos e idosos.</p>
+            <p>Acreditamos que educação, convivência segura e acesso à cultura são caminhos para formar cidadãos, fortalecer vínculos e ampliar oportunidades.</p>
           </div>
         </div>
       </section>
 
-      <section class="section section-soft" id="projetos">
+      <section class="section section-soft" id="nucleos">
         <div class="container">
           <div class="section-heading">
-            <div>
-              <p class="eyebrow">Nossos núcleos</p>
-              <h2>Programas que transformam realidades</h2>
-            </div>
-            <a class="text-link" href="#contato">Conheça o PASES</a>
+            <div><p class="eyebrow">Nossos núcleos</p><h2>Conheça nossos núcleos</h2></div>
           </div>
-
           <div class="cards">
-            <article class="card">
-              <div class="card-icon" aria-hidden="true">01</div>
-              <h3>CEDEC</h3>
-              <p>
-                Educação infantil integral para crianças de 6 meses a 5 anos,
-                com acompanhamento pedagógico, nutricional e psicológico.
-              </p>
-            </article>
-
-            <article class="card">
-              <div class="card-icon" aria-hidden="true">02</div>
-              <h3>CRER SER</h3>
-              <p>
-                Convivência e fortalecimento de vínculos para crianças e
-                adolescentes no contra turno escolar.
-              </p>
-            </article>
-
-            <article class="card">
-              <div class="card-icon" aria-hidden="true">03</div>
-              <h3>Mais núcleos</h3>
-              <p>
-                Conheça o Carinhoso, Sete Bola, MUB, Sempre Alerta e o Programa
-                Toque Musical.
-              </p>
-            </article>
+            <article class="card"><span class="card-number">01</span><h3>CEDEC</h3><p>Um dos núcleos do Projeto Assistencial Sementes de Esperança.</p></article>
+            <article class="card"><span class="card-number">02</span><h3>CRER SER</h3><p>Um espaço de convivência, desenvolvimento e fortalecimento de vínculos.</p></article>
+            <article class="card"><span class="card-number">03</span><h3>Outros núcleos</h3><p>Carinhoso, Sete Bola, MUB, Sempre Alerta e Programa Toque Musical.</p></article>
           </div>
         </div>
       </section>
 
-      <section class="section help" id="ajudar">
+      <section class="section" id="projetos">
+        <div class="container">
+          <p class="eyebrow">Projetos</p>
+          <h2>Educação, cultura, esporte e cidadania</h2>
+          <div class="pillars">
+            <article><span>01</span><h3>Educação</h3><p>Oportunidades de aprendizagem e desenvolvimento.</p></article>
+            <article><span>02</span><h3>Convivência</h3><p>Fortalecimento de vínculos e participação comunitária.</p></article>
+            <article><span>03</span><h3>Cultura e esporte</h3><p>Vivências que incentivam talentos e integração.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section partners" id="parcerias">
+        <div class="container partners-inner">
+          <p class="eyebrow">Parcerias</p>
+          <h2>Juntos podemos semear mais esperança.</h2>
+          <p>Empresas, instituições e pessoas podem contribuir para fortalecer as ações do PASES.</p>
+          <a class="button" href="mailto:ongpases@gmail.com?subject=Parceria%20com%20o%20PASES">Converse conosco</a>
+        </div>
+      </section>
+
+      <section class="section help" id="contribua">
         <div class="container help-card">
-          <div>
-            <p class="eyebrow eyebrow-light">Faça parte</p>
-            <h2>Você também pode ser um Semeador de Esperança.</h2>
-          </div>
-          <div class="help-actions">
-            <a class="button button-light" href="mailto:ongpases@gmail.com?subject=Quero%20contribuir">Quero doar</a>
-            <a class="button button-outline" href="https://wa.me/5561996681047" target="_blank" rel="noreferrer">Ser voluntário</a>
-          </div>
+          <div><p class="eyebrow eyebrow-light">Contribua</p><h2>Faça parte dessa história. Sua ajuda faz a diferença!</h2></div>
+          <a class="button button-light" href="mailto:ongpases@gmail.com?subject=Quero%20contribuir">Quero contribuir</a>
         </div>
       </section>
 
-      <section class="section contact" id="contato">
+      <section class="section volunteer" id="voluntario">
+        <div class="container volunteer-inner">
+          <div><p class="eyebrow">Voluntariado</p><h2>Doe seu tempo, compartilhe seus talentos.</h2></div>
+          <a class="button" href="https://wa.me/5561996681047" target="_blank" rel="noreferrer">Quero ser voluntário</a>
+        </div>
+      </section>
+
+      <section class="section contact" id="contatos">
         <div class="container contact-grid">
           <div>
-            <p class="eyebrow">Contato</p>
-            <h2>Vamos conversar?</h2>
-            <p>
-              Fale com o PASES para apoiar um núcleo específico, participar como
-              voluntário ou conhecer melhor nosso trabalho.
-            </p>
+            <p class="eyebrow">Contatos</p><h2>Fale com o PASES</h2>
             <div class="contact-details">
               <p><strong>WhatsApp:</strong> <a href="tel:+5561996681047">(61) 99668-1047</a></p>
               <p><strong>Direção:</strong> <a href="tel:+5561996778495">(61) 99677-8495</a></p>
@@ -173,42 +123,21 @@
               <p><strong>Instagram:</strong> <a href="https://www.instagram.com/ong.pases/" target="_blank" rel="noreferrer">@ong.pases</a></p>
             </div>
           </div>
-
-          <form class="contact-form" id="contact-form">
-            <label>
-              Nome
-              <input type="text" name="name" placeholder="Seu nome" required />
-            </label>
-            <label>
-              E-mail
-              <input type="email" name="email" placeholder="voce@email.com" required />
-            </label>
-            <label>
-              Mensagem
-              <textarea
-                name="message"
-                rows="4"
-                placeholder="Como podemos ajudar?"
-                required
-              ></textarea>
-            </label>
-            <button class="button" type="submit">Enviar mensagem</button>
-            <p class="form-status" role="status"></p>
-          </form>
+          <div class="contact-note">
+            <h3>Estamos à disposição!</h3>
+            <p>Entre em contato para conhecer melhor o trabalho, conversar sobre parcerias ou saber como apoiar os núcleos.</p>
+            <a class="text-link" href="mailto:ongpases@gmail.com">Enviar um e-mail</a>
+          </div>
         </div>
       </section>
     </main>
 
     <footer class="footer">
       <div class="container footer-grid">
-        <a class="logo logo-footer" href="#inicio">
-          <span class="logo-mark">P</span>
-          <span>PASES</span>
-        </a>
-        <p>© <span id="year"></span> ONG Pases. Todos os direitos reservados.</p>
+        <a class="footer-brand" href="#inicio">PASES <span>Projeto Assistencial Sementes de Esperança</span></a>
+        <p>© <span id="year"></span> PASES. Todos os direitos reservados.</p>
       </div>
     </footer>
-
     <script src="script.js"></script>
   </body>
 </html>
