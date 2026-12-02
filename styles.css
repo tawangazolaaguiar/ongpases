@@ -230,3 +230,41 @@ h3 { color: var(--navy); font-size: 22px; margin: 12px 0; }
  .pases-field-grid { grid-template-columns: 1fr; }
  .pases-field-grid .field-full { grid-column: auto; }
 }
+
+/* Área do doador e pagamento compacto */
+.payment-container { max-width: 860px; }
+.pases-payment-section { max-width: 620px; }
+.payment-safety-note { max-width: 620px; margin: 0 0 20px; padding: 10px 14px; color: #5f7067; background: #f3f8f4; border-left: 3px solid var(--green); font-size: 13px; }
+.pases-payment-section .payment-options { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; }
+.pases-payment-section .payment-option { min-height: 56px; padding: 8px 11px; }
+.payment-detail-panel { max-width: 620px; padding: 14px; }
+.pix-demo-inline { display: inline-flex; align-items: center; gap: 12px; max-width: 100%; margin-top: 8px; padding: 8px; }
+.pix-qr-small { flex: 0 0 76px; width: 76px; padding: 3px; }
+.pix-demo-copy { max-width: 260px; }
+.pases-payment-section .payment-footnote { margin: 14px 0; }
+.donor-area-cta { display:flex; align-items:center; justify-content:space-between; gap:28px; }
+.donor-area-cta > div { max-width:700px; }
+.donor-area-cta h2 { font-size:clamp(28px,3vw,38px); }
+.donor-area-cta p:not(.eyebrow) { color:var(--muted); }
+.account-page { min-height:65vh; background:linear-gradient(135deg,#f2f7fb,#f6faf7); }
+.account-layout { display:grid; grid-template-columns:1fr minmax(320px,470px); align-items:center; gap:70px; }
+.account-intro h1 { max-width:560px; margin:0; color:var(--purple); font:700 clamp(38px,5vw,58px)/1.12 Georgia,serif; }
+.account-intro > p:not(.eyebrow) { max-width:520px; color:var(--muted); font-size:17px; line-height:1.8; }
+.account-card { padding:28px; background:#fff; border:1px solid #e2e8ec; box-shadow:0 12px 35px #18334a12; }
+.account-tabs { display:grid; grid-template-columns:1fr 1fr; border-bottom:1px solid var(--line); margin-bottom:20px; }
+.account-tab { padding:13px; border:0; border-bottom:3px solid transparent; color:#77838b; background:#fff; font-weight:700; cursor:pointer; }
+.account-tab.is-active { color:var(--purple); border-bottom-color:var(--green); }
+.account-demo-warning { display:flex; flex-direction:column; gap:3px; margin-bottom:20px; padding:10px 12px; background:#f3f7f9; color:#5d6b74; font-size:12px; }
+.account-demo-warning strong { color:var(--navy); }
+.account-form { display:grid; gap:9px; }
+.account-form[hidden] { display:none !important; }
+.account-form h2 { font:700 25px Georgia,serif; }
+.account-form > p:not(.form-status) { margin:0 0 8px; color:var(--muted); font-size:13px; }
+.account-form > label:not(.account-consent) { color:#425466; font-size:12px; font-weight:700; }
+.account-form > input { width:100%; min-height:44px; padding:10px 12px; border:1px solid #d6dfe5; border-radius:3px; outline:none; font:inherit; font-size:14px; }
+.account-form > input:focus { border-color:var(--green); box-shadow:0 0 0 2px #26965b18; }
+.account-submit { width:100%; margin-top:10px; }
+.account-consent { display:flex; align-items:flex-start; gap:9px; color:#66727a; font-size:12px; font-weight:400; line-height:1.5; }
+.account-consent input { margin-top:3px; }
+@media(max-width:850px) { .account-layout { grid-template-columns:1fr; gap:30px; } .account-intro h1 { max-width:700px; } }
+@media(max-width:600px) { .pases-payment-section .payment-options { grid-template-columns:1fr; } .donor-area-cta { align-items:flex-start; flex-direction:column; } .account-card { padding:20px; } }
