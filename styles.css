@@ -164,3 +164,20 @@ h3 { color: var(--navy); font-size: 22px; margin: 12px 0; }
 .payment-footnote { max-width: 850px; margin: 26px 0; }
 @media (max-width: 850px) { .contribution-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 600px) { .contribution-grid, .payment-grid { grid-template-columns: 1fr; } .contribute-hero { padding: 64px 0; } }
+
+
+/* Demonstrações de pagamento e cadastro — sem coleta ou armazenamento */
+.qr-demo { width: min(100%, 240px); margin: 18px auto 12px; padding: 8px; background: #fff; border: 1px solid var(--line); }
+.qr-demo svg { display: block; width: 100%; height: auto; }
+.demo-form { display: grid; gap: 12px; margin-top: 18px; }
+.demo-form label, .donor-registration label { display: grid; gap: 5px; color: #425466; font-size: 14px; font-weight: 700; }
+.demo-form input, .demo-form select, .donor-registration input, .donor-registration select { width: 100%; min-height: 42px; padding: 9px 11px; color: #465767; background: #fff; border: 1px solid #cfd9e0; border-radius: 3px; font: inherit; }
+.demo-form input:disabled { color: #667785; background: #edf1f4; opacity: 1; }
+.demo-form .button:disabled { cursor: not-allowed; opacity: .65; }
+.demo-form small, .donor-registration small { color: var(--muted); font-size: 12px; line-height: 1.5; }
+.form-two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.donor-registration { max-width: 760px; display: grid; gap: 18px; padding: 28px; background: #fff; border: 1px solid var(--line); border-top: 4px solid var(--green); }
+.donor-registration .consent-line { display: flex; grid-template-columns: auto 1fr; align-items: flex-start; gap: 10px; font-weight: 400; }
+.donor-registration .consent-line input { width: 18px; min-height: 18px; margin-top: 3px; }
+.form-status { min-height: 1.5em; margin: 0; color: var(--green); font-size: 14px; font-weight: 700; }
+@media (max-width: 600px) { .form-two { grid-template-columns: 1fr; } .donor-registration { padding: 20px; } }
