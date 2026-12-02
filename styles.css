@@ -29,7 +29,7 @@ button { font: inherit; }
 .hero-photo { position: absolute; inset: 0; z-index: -2; background: url("https://ongpases.com.br/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-12-at-19.33.39.jpeg") center 42% / cover no-repeat; }
 .hero-shade { position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, #ffffff16 20%, #001d4a55 100%); }
 .hero-content { text-align: center; padding-block: 80px; color: white; text-shadow: 0 3px 5px #001c4d99; }
-.hero-script { margin: 0; color: white; font-family: "Brush Script MT", "Segoe Script", cursive; font-size: clamp(52px, 8vw, 112px); font-weight: 700; line-height: 1.15; -webkit-text-stroke: 1px var(--navy); paint-order: stroke fill; text-shadow: 3px 5px 0 var(--navy), 0 4px 14px #001d4a70; }
+.hero-script { margin: 0; color: var(--navy); font-family: "Brush Script MT", "Segoe Script", cursive; font-size: clamp(52px, 8vw, 112px); font-weight: 700; line-height: 1.15; -webkit-text-stroke: 1px #fff; paint-order: stroke fill; text-shadow: 2px 3px 0 #ffffff, 0 5px 14px #001d4a99; }
 .hero h1 { max-width: 950px; margin: 4px auto 28px; color: white; font-size: clamp(20px, 3vw, 36px); line-height: 1.2; font-weight: 800; text-shadow: 2px 3px 0 var(--navy), 0 2px 8px #001d4a; }
 .hero-link { display: inline-block; padding: 10px 22px; border: 2px solid white; border-radius: 3px; color: white; font-weight: 700; text-shadow: none; background: #063b83b8; }
 .hero-link:hover { background: var(--green); }
