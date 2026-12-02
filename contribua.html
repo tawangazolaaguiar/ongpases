@@ -1,15 +1,87 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Conheça as formas de contribuir com o PASES - Projeto Assistencial Sementes de Esperança."><meta name="theme-color" content="#0066b3"><title>Contribua com o PASES | PASES</title><link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Contribua com o PASES por meio de doações físicas ou de uma contribuição financeira demonstrativa."><meta name="theme-color" content="#0066b3"><title>Contribua com o PASES | PASES</title><link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <header class="header"><nav class="nav container" aria-label="Navegação principal"><a class="logo" href="index.html" aria-label="PASES - início"><img src="assets/logo-pases.webp" alt="PASES - Projeto Assistencial Sementes de Esperança"></a><button class="menu-button" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><span></span><span></span><span></span></button><div class="menu" id="menu">
 <a href="index.html">Home</a><a href="sobre.html">Sobre</a><a href="nucleos.html">Núcleos</a><a href="projetos.html">Projetos</a><a href="parcerias.html">Parcerias</a><a class="active" aria-current="page" href="contribua.html">Contribua</a><a href="voluntario.html">Voluntário</a><a href="contatos.html">Contatos</a>
 </div></nav></header>
 <main>
-<section class="section contribute-hero"><div class="container"><p class="eyebrow">Faça parte dessa história</p><h1>Doe itens e materiais</h1><p class="contribute-lead">Apoie o PASES com doações de itens e materiais que ajudam a fortalecer as atividades realizadas com crianças, adolescentes, famílias e toda a comunidade.</p><a class="button" href="#formas-de-ajudar">Veja o que pode ser doado</a></div></section>
-<section class="section section-soft" id="formas-de-ajudar"><div class="container"><div class="section-heading"><p class="eyebrow">Sua ajuda faz a diferença</p><h2>O que você pode doar</h2><p class="contribute-lead">Escolha a maneira que estiver ao seu alcance. Para combinar a entrega de doações físicas, entre em contato com a equipe do PASES.</p></div>
+<section class="section contribute-hero"><div class="container"><p class="eyebrow">Faça parte dessa história</p><h1>Contribua com o PASES</h1><p class="contribute-lead">Sua contribuição ajuda a fortalecer as atividades realizadas com crianças, adolescentes, famílias e toda a comunidade. Escolha como deseja ajudar.</p><a class="button" href="#contribuicao-financeira">Contribuir financeiramente</a></div></section>
+
+<section class="section section-soft" id="contribuicao-financeira"><div class="container payment-container">
+<div class="section-heading"><p class="eyebrow">Ajude a transformar vidas</p><h2>Contribuição financeira</h2><p class="contribute-lead">Escolha o valor e a forma de pagamento que prefere.</p></div>
+<div class="demo-alert" role="note"><strong>AMBIENTE DE DEMONSTRAÇÃO</strong><p>Esta página é apenas um teste visual. O QR Code não recebe pagamentos, os cartões não são processados e nenhum boleto será emitido ou enviado. Não informe dados reais de cartão ou pagamento.</p></div>
+
+<section class="pases-payment-section" aria-label="Opções demonstrativas de pagamento">
+<div class="checkout-section-heading"><h3>Qual valor deseja contribuir?</h3><p>Informe um valor em reais para simular sua contribuição.</p></div>
+<form class="demo-submit-form" id="contribution-demo-form">
+<div class="pases-field-grid form-two">
+<div class="form-field field-full"><label for="contribution-amount">Valor desejado (R$)</label><input id="contribution-amount" name="amount" type="number" min="1" step="0.01" placeholder="Ex.: 50,00" required></div>
+</div>
+<div class="checkout-section-heading" style="margin-top:24px"><h3>Como deseja contribuir?</h3><p>Selecione uma das opções abaixo para visualizar a demonstração.</p></div>
+<div class="payment-options" role="radiogroup" aria-label="Forma de contribuição">
+<label class="payment-option"><input type="radio" name="pases-payment" value="pix"><span class="payment-radio"></span><span class="payment-option-copy"><strong>PIX</strong><small>QR Code demonstrativo</small></span><span class="payment-symbol">▦</span></label>
+<label class="payment-option"><input type="radio" name="pases-payment" value="debit"><span class="payment-radio"></span><span class="payment-option-copy"><strong>Cartão de débito</strong><small>Visualizar campos de exemplo</small></span><span class="payment-symbol">▰</span></label>
+<label class="payment-option"><input type="radio" name="pases-payment" value="credit"><span class="payment-radio"></span><span class="payment-option-copy"><strong>Cartão de crédito</strong><small>Visualizar campos de exemplo</small></span><span class="payment-symbol">▰</span></label>
+<label class="payment-option"><input type="radio" name="pases-payment" value="boleto"><span class="payment-radio"></span><span class="payment-option-copy"><strong>Boleto bancário</strong><small>Simular solicitação por e-mail</small></span><span class="payment-symbol">▤</span></label>
+</div>
+
+<div class="payment-detail-panel" id="pases-pix-panel" hidden>
+<div class="payment-detail-heading"><h3>Pagamento por PIX</h3><span class="demo-tag">DEMONSTRAÇÃO</span></div>
+<p>Este QR Code é apenas ilustrativo e não contém uma cobrança PIX válida.</p>
+<div class="pix-demo-inline">
+<div class="pix-qr-small" aria-label="Ilustração de QR Code não pagável">
+<svg viewBox="0 0 21 21" role="img" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<rect width="21" height="21" fill="#fff"/>
+<path fill="#17384e" d="M1 1h7v7H1zM2 2v5h5V2zM3 3h3v3H3zM13 1h7v7h-7zM14 2v5h5V2zM15 3h3v3h-3zM1 13h7v7H1zM2 14v5h5v-5zM3 15h3v3H3zM9 1h2v2H9zM9 5h2v3H9zM9 10h2v2H9zM12 9h2v2h-2zM15 9h2v2h-2zM18 9h2v3h-2zM9 13h2v2H9zM12 13h3v2h-3zM16 13h2v2h-2zM9 16h2v2H9zM12 17h2v3h-2zM15 16h2v2h-2zM18 16h2v4h-2zM9 19h2v1H9zM15 19h2v1h-2z"/>
+</svg>
+</div><div class="pix-demo-copy"><strong>QR Code ilustrativo</strong><span>Não escaneie esperando realizar um pagamento.</span><small>Valor escolhido: <b id="pix-demo-amount">R$ 0,00</b></small></div>
+</div>
+</div>
+
+<div class="payment-detail-panel" id="pases-debit-panel" hidden>
+<div class="payment-detail-heading"><h3>Cartão de débito</h3><span class="demo-tag">DEMONSTRAÇÃO</span></div>
+<p>Campos ilustrativos. Use somente informações fictícias neste teste.</p>
+<div class="pases-field-grid form-two">
+<div class="form-field field-full"><label for="debit-name">Nome impresso no cartão</label><input id="debit-name" type="text" placeholder="NOME DE EXEMPLO" autocomplete="off"></div>
+<div class="form-field field-full"><label for="debit-number">Número do cartão fictício</label><input id="debit-number" type="text" inputmode="numeric" placeholder="0000 0000 0000 0000" autocomplete="off"></div>
+<div class="form-field"><label for="debit-expiry">Validade</label><input id="debit-expiry" type="text" placeholder="MM/AA" autocomplete="off"></div>
+<div class="form-field"><label for="debit-cvv">Código de segurança fictício</label><input id="debit-cvv" type="text" placeholder="000" autocomplete="off"></div>
+</div>
+<p class="payment-inline-note">Nenhum dado será transmitido, armazenado ou utilizado para cobrança.</p>
+</div>
+
+<div class="payment-detail-panel" id="pases-credit-panel" hidden>
+<div class="payment-detail-heading"><h3>Cartão de crédito</h3><span class="demo-tag">DEMONSTRAÇÃO</span></div>
+<p>Campos ilustrativos. Use somente informações fictícias neste teste.</p>
+<div class="pases-field-grid form-two">
+<div class="form-field field-full"><label for="credit-name">Nome impresso no cartão</label><input id="credit-name" type="text" placeholder="NOME DE EXEMPLO" autocomplete="off"></div>
+<div class="form-field field-full"><label for="credit-number">Número do cartão fictício</label><input id="credit-number" type="text" inputmode="numeric" placeholder="0000 0000 0000 0000" autocomplete="off"></div>
+<div class="form-field"><label for="credit-expiry">Validade</label><input id="credit-expiry" type="text" placeholder="MM/AA" autocomplete="off"></div>
+<div class="form-field"><label for="credit-cvv">Código de segurança fictício</label><input id="credit-cvv" type="text" placeholder="000" autocomplete="off"></div>
+<div class="form-field field-full"><label for="credit-installments">Parcelamento demonstrativo</label><select id="credit-installments"><option>À vista</option><option>2 vezes</option><option>3 vezes</option><option>4 vezes</option><option>5 vezes</option><option>6 vezes</option></select></div>
+</div>
+<p class="payment-inline-note">Nenhum dado será transmitido, armazenado ou utilizado para cobrança.</p>
+</div>
+
+<div class="payment-detail-panel" id="pases-boleto-panel" hidden>
+<div class="payment-detail-heading"><h3>Boleto bancário</h3><span class="demo-tag">DEMONSTRAÇÃO</span></div>
+<p>Informe um e-mail fictício para simular a solicitação do boleto. Nenhuma mensagem será enviada.</p>
+<div class="pases-field-grid">
+<div class="form-field"><label for="boleto-email">E-mail</label><input id="boleto-email" type="email" placeholder="seuemail@exemplo.com" autocomplete="off"></div>
+</div>
+</div>
+
+<button class="button" type="submit" style="margin-top:20px">Testar demonstração</button>
+<p class="form-status" aria-live="polite"></p>
+</form>
+<p class="payment-footnote">Para receber contribuições reais, será necessário integrar um intermediador de pagamentos e configurar o processamento seguro de PIX, cartões e boletos.</p>
+</section>
+</div></section>
+
+<section class="section" id="doacoes-fisicas"><div class="container"><div class="section-heading"><p class="eyebrow">Sua ajuda também chega em forma de cuidado</p><h2>Doações de itens e materiais</h2><p class="contribute-lead">Para combinar a entrega de doações físicas, entre em contato com a equipe do PASES e confirme as necessidades atuais.</p></div>
 <div class="contribution-grid">
 <article class="contribution-card"><div class="contribution-symbol">🥫</div><h3>Alimentos</h3><p>Alimentos não perecíveis, cestas básicas e itens de alimentação.</p></article>
 <article class="contribution-card"><div class="contribution-symbol">👕</div><h3>Roupas e calçados</h3><p>Peças limpas e em bom estado para crianças, jovens e adultos.</p></article>
@@ -20,8 +92,39 @@
 </div>
 <div class="physical-donation-contact"><strong>Quer doar algum item?</strong><p>Converse com a equipe para confirmar as necessidades atuais e combinar a melhor forma de entrega.</p><a class="text-link" href="contatos.html">Fale com o PASES</a></div>
 </div></section>
-
 </main>
 <footer class="footer"><div class="container footer-grid"><a class="footer-brand" href="index.html">PASES <span>Projeto Assistencial Sementes de Esperança</span></a><p>© <span class="year"></span> PASES. Todos os direitos reservados.</p></div></footer>
 <script src="script.js"></script>
+<script>
+const amountInput = document.querySelector("#contribution-amount");
+const pixAmount = document.querySelector("#pix-demo-amount");
+if (amountInput && pixAmount) {
+  const updatePixAmount = () => {
+    const value = Number(amountInput.value || 0);
+    pixAmount.textContent = value.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+  };
+  amountInput.addEventListener("input", updatePixAmount);
+  updatePixAmount();
+}
+const contributionForm = document.querySelector("#contribution-demo-form");
+if (contributionForm) {
+  contributionForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const selected = document.querySelector('input[name="pases-payment"]:checked');
+    const status = contributionForm.querySelector(".form-status");
+    if (!selected) {
+      status.textContent = "Selecione uma forma de contribuição para continuar a demonstração.";
+      return;
+    }
+    const amount = Number(amountInput.value || 0).toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+    const messages = {
+      pix: "QR Code ilustrativo exibido. Nenhum pagamento PIX foi gerado.",
+      debit: "Demonstração de cartão de débito concluída. Nenhuma cobrança foi realizada.",
+      credit: "Demonstração de cartão de crédito concluída. Nenhuma cobrança foi realizada.",
+      boleto: "Solicitação de boleto simulada. Nenhum boleto ou e-mail foi enviado."
+    };
+    status.textContent = messages[selected.value] + " Valor escolhido: " + amount + ".";
+  });
+}
+</script>
 </body></html>
